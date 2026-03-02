@@ -1,0 +1,217 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="me.rxrw.droidagent"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- 权限 -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:5:5-67
+12-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:5:22-64
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:6:5-77
+13-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:6:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+14-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:7:5-89
+14-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:7:22-86
+15    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+15-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:8:5-81
+15-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:8:22-78
+16    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+16-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:9:5-78
+16-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:9:22-75
+17    <uses-permission
+17-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:10:5-11:38
+18        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+18-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:10:22-78
+19        android:maxSdkVersion="28" />
+19-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:11:9-35
+20    <uses-permission
+20-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:12:5-13:38
+21        android:name="android.permission.READ_EXTERNAL_STORAGE"
+21-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:12:22-77
+22        android:maxSdkVersion="32" />
+22-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:13:9-35
+23
+24    <!-- 查询所有已安装 App（Android 11+ 包可见性） -->
+25    <queries>
+25-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:16:5-21:15
+26        <intent>
+26-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:17:9-20:18
+27            <action android:name="android.intent.action.MAIN" />
+27-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:18:13-65
+27-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:18:21-62
+28
+29            <category android:name="android.intent.category.LAUNCHER" />
+29-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:19:13-73
+29-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:19:23-70
+30        </intent>
+31    </queries>
+32
+33    <permission
+33-->[androidx.core:core:1.9.0] /Users/i/.gradle/caches/8.14/transforms/8a3de99799b7edae121b090e7a1f8f1f/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+34        android:name="me.rxrw.droidagent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+34-->[androidx.core:core:1.9.0] /Users/i/.gradle/caches/8.14/transforms/8a3de99799b7edae121b090e7a1f8f1f/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+35        android:protectionLevel="signature" />
+35-->[androidx.core:core:1.9.0] /Users/i/.gradle/caches/8.14/transforms/8a3de99799b7edae121b090e7a1f8f1f/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+36
+37    <uses-permission android:name="me.rxrw.droidagent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+37-->[androidx.core:core:1.9.0] /Users/i/.gradle/caches/8.14/transforms/8a3de99799b7edae121b090e7a1f8f1f/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+37-->[androidx.core:core:1.9.0] /Users/i/.gradle/caches/8.14/transforms/8a3de99799b7edae121b090e7a1f8f1f/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+38
+39    <application
+39-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:23:5-92:19
+40        android:allowBackup="true"
+40-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:24:9-35
+41        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+41-->[androidx.core:core:1.9.0] /Users/i/.gradle/caches/8.14/transforms/8a3de99799b7edae121b090e7a1f8f1f/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+42        android:debuggable="true"
+43        android:extractNativeLibs="false"
+44        android:label="DroidAgent"
+44-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:25:9-35
+45        android:theme="@style/Theme.AppCompat.Light" >
+45-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:26:9-53
+46
+47        <!-- 主 Activity -->
+48        <activity
+48-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:29:9-36:20
+49            android:name="me.rxrw.droidagent.MainActivity"
+49-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:30:13-41
+50            android:exported="true" >
+50-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:31:13-36
+51            <intent-filter>
+51-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:32:13-35:29
+52                <action android:name="android.intent.action.MAIN" />
+52-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:18:13-65
+52-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:18:21-62
+53
+54                <category android:name="android.intent.category.LAUNCHER" />
+54-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:19:13-73
+54-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:19:23-70
+55            </intent-filter>
+56        </activity>
+57
+58        <!-- Agent 主服务（前台服务，跑 HTTP Server） -->
+59        <service
+59-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:39:9-42:58
+60            android:name="me.rxrw.droidagent.AgentService"
+60-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:40:13-41
+61            android:exported="false"
+61-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:41:13-37
+62            android:foregroundServiceType="specialUse" />
+62-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:42:13-55
+63
+64        <!-- 无障碍服务（UI 操作核心） -->
+65        <service
+65-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:45:9-56:19
+66            android:name="me.rxrw.droidagent.AgentAccessibilityService"
+66-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:46:13-54
+67            android:exported="true"
+67-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:47:13-36
+68            android:label="DroidAgent 无障碍"
+68-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:48:13-43
+69            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+69-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:49:13-79
+70            <intent-filter>
+70-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:50:13-52:29
+71                <action android:name="android.accessibilityservice.AccessibilityService" />
+71-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:51:17-92
+71-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:51:25-89
+72            </intent-filter>
+73
+74            <meta-data
+74-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:53:13-55:64
+75                android:name="android.accessibilityservice"
+75-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:54:17-60
+76                android:resource="@xml/accessibility_config" />
+76-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:55:17-61
+77        </service>
+78
+79        <!-- 通知监听服务 -->
+80        <service
+80-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:59:9-67:19
+81            android:name="me.rxrw.droidagent.AgentNotificationService"
+81-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:60:13-53
+82            android:exported="true"
+82-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:61:13-36
+83            android:label="DroidAgent 通知"
+83-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:62:13-42
+84            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+84-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:63:13-87
+85            <intent-filter>
+85-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:64:13-66:29
+86                <action android:name="android.service.notification.NotificationListenerService" />
+86-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:65:17-99
+86-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:65:25-96
+87            </intent-filter>
+88        </service>
+89
+90        <!-- 自定义输入法 -->
+91        <service
+91-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:70:9-81:19
+92            android:name="me.rxrw.droidagent.AgentInputMethod"
+92-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:71:13-45
+93            android:exported="true"
+93-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:72:13-36
+94            android:label="DroidAgent IME"
+94-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:73:13-43
+95            android:permission="android.permission.BIND_INPUT_METHOD" >
+95-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:74:13-70
+96            <intent-filter>
+96-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:75:13-77:29
+97                <action android:name="android.view.InputMethod" />
+97-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:76:17-67
+97-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:76:25-64
+98            </intent-filter>
+99
+100            <meta-data
+100-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:78:13-80:54
+101                android:name="android.view.im"
+101-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:79:17-47
+102                android:resource="@xml/ime_config" />
+102-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:80:17-51
+103        </service>
+104
+105        <!-- 开机自启 -->
+106        <receiver
+106-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:84:9-90:20
+107            android:name="me.rxrw.droidagent.BootReceiver"
+107-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:85:13-41
+108            android:exported="true" >
+108-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:86:13-36
+109            <intent-filter>
+109-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:87:13-89:29
+110                <action android:name="android.intent.action.BOOT_COMPLETED" />
+110-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:88:17-79
+110-->/Users/i/Code/droid-agent/app/src/main/AndroidManifest.xml:88:25-76
+111            </intent-filter>
+112        </receiver>
+113
+114        <provider
+114-->[androidx.emoji2:emoji2:1.2.0] /Users/i/.gradle/caches/8.14/transforms/d5f4a8efd147ab8e09b8ad8f9f6df132/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+115            android:name="androidx.startup.InitializationProvider"
+115-->[androidx.emoji2:emoji2:1.2.0] /Users/i/.gradle/caches/8.14/transforms/d5f4a8efd147ab8e09b8ad8f9f6df132/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+116            android:authorities="me.rxrw.droidagent.androidx-startup"
+116-->[androidx.emoji2:emoji2:1.2.0] /Users/i/.gradle/caches/8.14/transforms/d5f4a8efd147ab8e09b8ad8f9f6df132/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+117            android:exported="false" >
+117-->[androidx.emoji2:emoji2:1.2.0] /Users/i/.gradle/caches/8.14/transforms/d5f4a8efd147ab8e09b8ad8f9f6df132/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+118            <meta-data
+118-->[androidx.emoji2:emoji2:1.2.0] /Users/i/.gradle/caches/8.14/transforms/d5f4a8efd147ab8e09b8ad8f9f6df132/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+119                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+119-->[androidx.emoji2:emoji2:1.2.0] /Users/i/.gradle/caches/8.14/transforms/d5f4a8efd147ab8e09b8ad8f9f6df132/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+120                android:value="androidx.startup" />
+120-->[androidx.emoji2:emoji2:1.2.0] /Users/i/.gradle/caches/8.14/transforms/d5f4a8efd147ab8e09b8ad8f9f6df132/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+121            <meta-data
+121-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/i/.gradle/caches/8.14/transforms/3ee82d64c8eb7aa8d07b33a61366955d/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+122                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+122-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/i/.gradle/caches/8.14/transforms/3ee82d64c8eb7aa8d07b33a61366955d/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+123                android:value="androidx.startup" />
+123-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/i/.gradle/caches/8.14/transforms/3ee82d64c8eb7aa8d07b33a61366955d/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+124        </provider>
+125    </application>
+126
+127</manifest>

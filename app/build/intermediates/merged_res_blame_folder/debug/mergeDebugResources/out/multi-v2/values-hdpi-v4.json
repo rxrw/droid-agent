@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "me.rxrw.droidagent.app-mergeDebugResources-18:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/Users/i/.gradle/caches/8.14/transforms/f8470f03b5ffbce578bb6fa8a086ef17/transformed/appcompat-1.6.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}
