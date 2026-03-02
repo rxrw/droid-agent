@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="accessibility_description">DroidAgent 无障碍服务，用于远程控制手机 UI 操作</string>
-    <string name="app_name">DroidAgent</string>
-</resources>
